@@ -1,37 +1,8 @@
 
 """
-Financial Econometrics & ML Project (Single-File Edition)
+Financial Econometrics & ML Project 
 ========================================================
 
-Niche Theme: **Two-Asset Portfolio Risk Lab** with a small universe (5 assets) to study
-volatility, dependence, and predictability — aligned with the module objectives provided.
-
-How to run (basic):
--------------------
-$ python fin_econometrics_project.py
-    -> Runs end-to-end on synthetic daily prices for 5 assets (approx 4 years of data).
-    -> Creates an "outputs/" folder with charts, CSVs, and a summary JSON.
-
-Optional: Use your own prices CSV
----------------------------------
-Your CSV should have a Date column (YYYY-MM-DD or similar) and one column per asset with *prices*.
-$ python fin_econometrics_project.py --csv my_prices.csv
-
-Main deliverables (saved under ./outputs):
-------------------------------------------
-- Summary report (summary.json) with metrics from OLS, tests, VAR/cointegration, GARCH, etc.
-- Diagnostic charts: QQ plots, ACF/PACF, ARMA residual checks, rolling vol, copula scatter, etc.
-- CSVs: returns.csv, factors.csv, garch_vol.csv
-- Model artifacts: simple ML results for next-day return prediction
-
-Dependencies:
--------------
-- numpy, pandas, scipy, statsmodels, scikit-learn, matplotlib
-(These are commonly available in data-science Python stacks.)
-No seaborn is used. No internet access required.
-
-Author: ChatGPT (GPT‑5 Thinking)
-License: MIT (for educational use)
 """
 import argparse
 import warnings
